@@ -1,17 +1,19 @@
-**[Home](Home)**
+# Dragon Mounts 2
+
+[Home](Home)
 
 ---
 
-**Wiki**
+### Content
 
-* [Dragons](Dragons)
-* [Items & Equipment](Items)
-* [Recipes](Recipes)
-* [Blocks](Blocks)
+[Dragons](Dragons)
+[Items & Equipment](Items)
+[Recipes](Recipes)
+[Blocks](Blocks)
 
 ---
 
-**More**
+### More
 
-* [Unofficial Alternatives](Unofficial-Alternatives)
-* [Credits](Credits)
+[Unofficial Alternatives](Unofficial-Alternatives)
+[Credits](Credits)
