@@ -2,8 +2,10 @@
 ![](https://img.shields.io/badge/v1.2.5-Bedrock%201.21%2B-7c3aed?style=flat-square)
 
 **[Home](Home)**
-
 ---
+- Navigation
+- Quick Start
+- Content at a Glance
 
 **Guide**
 ---
@@ -12,7 +14,6 @@
 - [Recipes](Recipes)
 - [Blocks](Blocks)
 
----
 
 **More**
 ---
