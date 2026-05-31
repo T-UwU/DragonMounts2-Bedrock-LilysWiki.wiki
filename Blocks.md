@@ -2,24 +2,6 @@
 
 ---
 
-## Dragon Forge
-
-<img src="images/block_dragon_forge.png" width="64" style="image-rendering: pixelated;">
-
-The central crafting station of the mod. **All mod recipes** (except the Forge itself) are made here.
-
-| Property | Value |
-|----------|-------|
-| Crafting grid | 3×3 |
-| Mining time | 3.0 seconds |
-| Tool | Pickaxe |
-| Blast resistance | 15.0 |
-| Sounds like | Stone |
-
-**Recipe** → See [Recipes](Recipes#dragon-forge)
-
----
-
 ## Dragon Core
 
 <img src="images/block_dragon_core.png" width="64" style="image-rendering: pixelated;">
@@ -56,7 +38,7 @@ A decorative nest block for your dragon stables.
 | Flammability | Very high (catch: 30, destroy: 77) |
 | Map color | Brown `#7A653D` |
 
-**Recipe:** `9× Stick` in Dragon Forge
+**Recipe:** `9× Stick`
 
 ---
 
