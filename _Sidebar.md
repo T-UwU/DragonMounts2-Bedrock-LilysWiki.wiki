@@ -15,3 +15,5 @@
 **More**
 - [Unofficial Alternatives](Unofficial-Alternatives)
 - [Credits](Credits)
+
+<img src="images/egg_fire.png" width="20" style="image-rendering:pixelated"> <img src="images/egg_sunlight.png" width="20" style="image-rendering:pixelated"> <img src="images/egg_forest.png" width="20" style="image-rendering:pixelated"> <img src="images/egg_water.png" width="20" style="image-rendering:pixelated"> <img src="images/egg_ice.png" width="20" style="image-rendering:pixelated"> <img src="images/egg_enchant.png" width="20" style="image-rendering:pixelated"> <img src="images/egg_aether.png" width="20" style="image-rendering:pixelated"> <img src="images/egg_nether.png" width="20" style="image-rendering:pixelated">
