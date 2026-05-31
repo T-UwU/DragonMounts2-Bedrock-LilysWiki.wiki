@@ -1,9 +1,17 @@
-## [Home](https://github.com/DragonMounts-Team/DragonMounts-Bedrock/wiki)
-* [Dragon Eggs](https://github.com/DragonMounts-Team/DragonMounts-Bedrock/wiki/Dragon-Eggs)
-* Dragons
-* F.A.Q
-* [Credits](https://github.com/DragonMounts-Team/DragonMounts-Bedrock/wiki/Credits)
+**[Home](Home)**
 
-## Other Documentation
-* Texture Packs
-* [Unofficial Alternatives](https://github.com/DragonMounts-Team/DragonMounts2-Bedrock/wiki/Unofficial-Alternatives) - Add-ons similar to Dragon Mounts.
+---
+
+**Wiki**
+
+* [Dragons](Dragons)
+* [Items & Equipment](Items)
+* [Recipes](Recipes)
+* [Blocks](Blocks)
+
+---
+
+**More**
+
+* [Unofficial Alternatives](Unofficial-Alternatives)
+* [Credits](Credits)
