@@ -13,7 +13,7 @@ Dragon Mounts 2 adds **17 tameable dragon species** to Minecraft Bedrock Edition
 | [Dragons](Dragons) | All 17 species, stats, breath weapons, nest locations, taming |
 | [Items & Equipment](Items) | Scales, weapons, armor, amulets, essences, flutes |
 | [Recipes](Recipes) | Every crafting recipe with visual grids |
-| [Blocks](Blocks) | Eggs, scale blocks, Dragon Core, Dragon Forge |
+| [Blocks](Blocks) | Eggs, scale blocks, Dragon Core |
 
 ---
 
