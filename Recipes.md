@@ -1,22 +1,5 @@
 # Recipes
 
-> All recipes, except the Dragon Forge itself and colored whistles, are crafted at the **Dragon Forge**.
-
----
-
-## Dragon Forge
-
-> [!IMPORTANT]
-> This is the **only recipe** that uses a regular crafting table. Build it first.
-
-```
-[ Iron ][ Iron ][ Iron ]
-[ Iron ][Table ][ Iron ]
-[ Iron ][ Iron ][ Iron ]
-```
-
-`8× Iron Ingot` + `1× Crafting Table` → **Dragon Forge ×1**
-
 ---
 
 ## Tools
@@ -260,7 +243,7 @@ Same grid for all 6 types. Swap `BLOCK` and `INGOT` for the material:
 
 `2× String` + `2× Stick` *(diagonal)*
 
-**To dye it** at a regular crafting table *(not Dragon Forge)*:
+**To dye it**:
 
 `Whistle + Dye` → Dyed Whistle
 
@@ -371,7 +354,7 @@ Same grid for all 6 types. Swap `BLOCK` and `INGOT` for the material:
 
 `9× Scales` of the same type → **Scale Block ×1**
 
-The inverse recipe also exists in the Dragon Forge:
+The inverse recipe also exists:
 
 ```
 ┌──────────────────┐
@@ -407,7 +390,7 @@ The inverse recipe also exists in the Dragon Forge:
 
 ### Ender Egg: Two-way Conversion
 
-Convert between the vanilla Ender Dragon egg and the mod version. Both directions are available in the Dragon Forge.
+Convert between the vanilla Ender Dragon egg and the mod version.
 
 ```
 Vanilla → Mod         Mod → Vanilla
@@ -424,7 +407,7 @@ Each recipe uses a **single slot**.
 ### Cooked Dragon Meat (Furnace)
 
 > [!NOTE]
-> This recipe uses a **furnace**, not the Dragon Forge.
+> This recipe uses a **furnace**.
 
 <img src="images/dragon_meat_raw.png" width="40" style="image-rendering: pixelated;"> → Furnace → <img src="images/dragon_meat_cooked.png" width="40" style="image-rendering: pixelated;">
 
