@@ -1,13 +1,12 @@
 ## Dragon Mounts 2
 ![](https://img.shields.io/badge/v1.2.5-Bedrock%201.21%2B-7c3aed?style=flat-square)
 
----
-
 **[Home](Home)**
 
 ---
 
 **Guide**
+---
 - [Dragons](Dragons)
 - [Items & Equipment](Items)
 - [Recipes](Recipes)
@@ -16,6 +15,7 @@
 ---
 
 **More**
+---
 - [Unofficial Alternatives](Unofficial-Alternatives)
 - [Credits](Credits)
 
