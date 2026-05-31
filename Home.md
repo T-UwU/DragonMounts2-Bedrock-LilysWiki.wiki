@@ -1,6 +1,6 @@
 # Dragon Mounts 2
 
-**Version 1.2.6** · Minecraft Bedrock Edition 1.21+
+**Version 1.2.5** · Minecraft Bedrock Edition 1.21+
 
 Dragon Mounts 2 adds **17 tameable dragon species** to Minecraft Bedrock Edition. Ever since wild dragons went extinct from overhunting, their eggs have been left scattered across all three dimensions. Find them, hatch them, and raise your own dragon.
 
